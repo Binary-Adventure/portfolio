@@ -1,0 +1,83 @@
+[
+  {
+    "platform": "GitHub",
+    "handle": "Binary-Adventure",
+    "description": {
+      "en": "Source code of public projects: a PDF-to-PostgreSQL parser, Telegram and Discord bots, an order monitor.",
+      "ru": "Исходный код публичных проектов: парсер PDF в PostgreSQL, Telegram- и Discord-боты, монитор заказов."
+    },
+    "url": "https://github.com/Binary-Adventure",
+    "cta": {
+      "en": "Open GitHub",
+      "ru": "Открыть GitHub"
+    }
+  },
+  {
+    "platform": "Telegram",
+    "handle": "@milat_contact",
+    "description": {
+      "en": "Direct contact for tasks and offers.",
+      "ru": "Личная связь по задачам и предложениям."
+    },
+    "url": "https://t.me/milat_contact",
+    "cta": {
+      "en": "Message on Telegram",
+      "ru": "Написать в Telegram"
+    }
+  },
+  {
+    "platform": "Kwork",
+    "handle": "_milat",
+    "description": {
+      "en": "Orders on the marketplace: parsers, Telegram and Discord bots, automation, datasets and AI content.",
+      "ru": "Заказы на бирже: парсеры, Telegram- и Discord-боты, автоматизация, датасеты и AI-контент."
+    },
+    "url": "https://kwork.ru/user/_milat",
+    "cta": {
+      "en": "Open Kwork",
+      "ru": "Открыть Kwork"
+    }
+  },
+  {
+    "platform": "FL.ru",
+    "handle": "itstwink1088",
+    "description": {
+      "en": "Freelancer profile: a portfolio of public projects and Python development services.",
+      "ru": "Профиль фрилансера: портфолио из публичных проектов и услуги по Python-разработке."
+    },
+    "url": "https://www.fl.ru/users/itstwink1088/",
+    "cta": {
+      "en": "Open FL.ru",
+      "ru": "Открыть FL.ru"
+    }
+  },
+  {
+    "platform": "Freelance.ru",
+    "handle": "milatdev",
+    "description": {
+      "en": "Freelancer profile: parsers, bots and automation in Python.",
+      "ru": "Профиль фрилансера: парсеры, боты и автоматизация на Python."
+    },
+    "url": "https://freelance.ru/milatdev",
+    "cta": {
+      "en": "Open Freelance.ru",
+      "ru": "Открыть Freelance.ru"
+    }
+  },
+  {
+    "platform": "hh.ru",
+    "handle": {
+      "en": "Python developer resume",
+      "ru": "Резюме Python-разработчика"
+    },
+    "description": {
+      "en": "Public resume for employers and job offers.",
+      "ru": "Открытое резюме для работодателей и предложений о найме."
+    },
+    "url": "https://hh.ru/resume/f1c4841aff0c91a48d0039ed1f4a663862385a",
+    "cta": {
+      "en": "Open resume",
+      "ru": "Открыть резюме"
+    }
+  }
+]
