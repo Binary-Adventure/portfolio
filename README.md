@@ -25,7 +25,7 @@ Add a platform profile by adding one object to `data/profiles.json`, then run `p
 
 ## Facts and boundaries
 
-- Facts come from `.memory/user/accounts.md`, `.memory/projects/career/resume/resume-detailed.ru.md` and the four public repositories' READMEs.
+- Facts come from `.memory/user/accounts.md`, `.memory/projects/career/resume/resume-detailed.ru.md` and the five public repositories' READMEs (rpatyphoon-parser, tg-shop-bot, order-hunter, crystalrp-bot, agent-net).
 - Six live profiles: GitHub, Telegram, Kwork, FL.ru, Freelance.ru, hh.ru.
 - No phone, e-mail or prices are published on the page (owner decision 2026-12-16). No analytics, cookies or third-party requests.
-- Deployed on GitHub Pages (`Binary-Adventure/portfolio`, `main` branch root). If a custom domain is added later, update canonical, hreflang, Open Graph URLs and `BASE_URL` references.
+- Deployed on GitHub Pages (`Binary-Adventure/portfolio`, `main` branch) via `.github/workflows/pages.yml`, which publishes `index.html`, `ru/` and `assets/`. If a custom domain is added later, update canonical, hreflang, Open Graph URLs and `BASE_URL` references.

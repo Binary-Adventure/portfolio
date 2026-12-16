@@ -444,6 +444,8 @@ a { color: inherit; }
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 .project-card:hover { border-color: var(--border-hi); background: var(--tile-hi); }
+.project-card--wide { grid-column: 1 / -1; }
+.project-card--wide p { max-width: 80ch; }
 .project-tag {
   margin: 0 0 10px;
   font-family: var(--mono);
