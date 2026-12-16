@@ -218,6 +218,8 @@ a { color: inherit; }
 }
 .section { padding: 92px 0; border-top: 1px solid rgba(48, 50, 71, 0.5); }
 .section-head { max-width: 720px; margin-bottom: 40px; }
+.section-head--compact { margin-bottom: 28px; }
+.section-head--compact .eyebrow { margin-bottom: 0; }
 .section-head h2 {
   margin: 0 0 14px;
   font-size: clamp(1.9rem, 4vw, 2.6rem);
